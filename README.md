@@ -1,5 +1,7 @@
 # Artikate Backend Assessment
 
+📹 [Video walkthrough](https://drive.google.com/file/d/1av3lL4gDG5iITlfcYa63ZMxuyFljLRQx/view?usp=sharing)
+
 Two parts: an N+1 query fix and a rate-limited async email queue.
 
 ## Section 1 — N+1 Fix
